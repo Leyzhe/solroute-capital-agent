@@ -1,0 +1,28 @@
+{
+  "name": "solroute-capital-agent",
+  "version": "1.0.0",
+  "description": "Autonomous Solana Treasury, Payroll & Multi-Hop Capital Routing Agent powered by MultiHopper REST/MCP & OOBE Steve Capital Guardrails",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "agent:demo": "node src/cli-demo.js",
+    "test": "node --test tests/agent.test.js"
+  },
+  "keywords": [
+    "solana",
+    "multihopper",
+    "oobe-protocol",
+    "steve-capital",
+    "mcp",
+    "autonomous-agent",
+    "treasury-routing"
+  ],
+  "author": "Leyzhe",
+  "license": "MIT",
+  "dependencies": {
+    "@solana/web3.js": "1.95.8"
+  },
+  "overrides": {
+    "uuid": "9.0.1"
+  }
+}
